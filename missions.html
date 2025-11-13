@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Cosotech — Missions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Cosotech Missions — Teknofest Model Rocket Team" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="missions">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="nav-wrap" role="navigation" aria-label="Primary">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="brand" data-i18n="brand">Cosotech</a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+        <li><a href="missions.html" data-i18n="nav.missions" aria-current="page">Our Missions</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="page-hero" class="section" aria-label="Missions hero">
+      <canvas id="stars-canvas" aria-hidden="true"></canvas>
+      <button class="stars-skip" type="button" data-i18n="stars.skip" hidden>Skip animation</button>
+      <div class="container" style="text-align:center; position: relative; z-index:1; max-width: 880px;">
+        <h1 data-i18n="missions.title">Our Missions</h1>
+        <p class="lead" data-i18n="missions.subtitle">From design to launch — pushing boundaries with every flight.</p>
+      </div>
+    </section>
+
+    <section id="missions-list" class="section alt reveal" aria-labelledby="missions-list-title">
+      <div class="container">
+        <h2 id="missions-list-title" data-i18n="missions.current">Current Mission</h2>
+        <div class="cards-grid" role="list">
+          <article class="card" role="listitem">
+            <h3 data-i18n="missions.m1.title">Model Rocket — Target 1000m+</h3>
+            <p class="muted" data-i18n="missions.m1.desc">A lightweight, stable rocket optimized for altitude, with reliable recovery and telemetry.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="missions-cta" class="section reveal" aria-labelledby="missions-cta-title">
+      <div class="container" style="text-align:center; max-width:800px;">
+        <h2 id="missions-cta-title" data-i18n="missions.cta.title">Follow the Journey</h2>
+        <p data-i18n="missions.cta.text">Stay updated as we build, test, and launch. Your feedback helps us improve.</p>
+        <div class="center">
+          <a class="btn primary" href="contact.html" data-i18n="missions.cta.btn">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

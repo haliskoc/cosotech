@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow sensitive paths (if any in future)
+Disallow: /api/
+Disallow: /.well-known/
+
+# Sitemap
+Sitemap: https://your-domain.vercel.app/sitemap.xml

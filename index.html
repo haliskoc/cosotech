@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Cosotech - Reaching for the Stars</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Cosotech — five passionate high school students competing in the Teknofest Model Rocket Competition. Reaching for the stars with innovation and teamwork."
+        />
+        <meta name="color-scheme" content="dark light" />
+        <meta name="theme-color" content="#0b0f1a" />
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:;" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body data-page="home">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header id="site-header" class="nav-wrap" role="navigation" aria-label="Primary">
+            <nav class="nav container" aria-label="Main">
+                <a href="index.html" class="brand" data-i18n="brand">Cosotech</a>
+                <button class="nav-toggle" type="button" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                    <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="missions.html" data-i18n="nav.missions">Our Missions</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    <li class="lang-switch" role="group" aria-label="Language">
+                        <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+                        <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <!-- Hero -->
+            <section id="hero" class="section" aria-label="Intro">
+                <canvas id="stars-canvas" aria-hidden="true"></canvas>
+                <button class="stars-skip" type="button" data-i18n="stars.skip" hidden>Skip animation</button>
+                <div class="container">
+                    <h1 data-i18n="hero.title">Cosotech Reaching for the Stars</h1>
+                    <p class="lead" data-i18n="hero.lead">
+                        We are five passionate high school students dedicated to aerospace engineering, united by our mission to innovate, create, and push the boundaries of what's possible through the Teknofest Model Rocket Competition.
+                    </p>
+
+                    <div class="arrow-wrap" aria-hidden="false">
+                        <button
+                            class="down-arrow"
+                            aria-label="Scroll to explore"
+                            data-scroll-target="#mission"
+                        >
+                            ↓
+                        </button>
+                        <p class="scroll-prompt" data-i18n="hero.scroll">Scroll to explore</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Mission -->
+            <section
+                id="mission"
+                class="section alt reveal"
+                aria-labelledby="mission-title"
+            >
+                <div class="container">
+                    <h2 id="mission-title" data-i18n="mission.title">Our Mission</h2>
+                    <p data-i18n="mission.p1">
+                        At Cosotech, we believe that the future of space exploration begins with young minds 敢于梦想和创新. Our team is dedicated to designing, building, and launching model rockets that push the boundaries of what's possible while learning the fundamentals of aerospace engineering.
+                    </p>
+                    <p data-i18n="mission.p2">
+                        Through the prestigious Teknofest Model Rocket Competition, we showcase our technical skills, creativity, and teamwork, inspiring others to pursue careers in STEM fields and contribute to Turkey's growing aerospace sector.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Meet Our Team -->
+            <section
+                id="team"
+                class="section reveal"
+                aria-labelledby="team-title"
+            >
+                <div class="container">
+                    <h2 id="team-title" data-i18n="team.title">Meet Our Team</h2>
+                    <p class="subtitle" data-i18n="team.subtitle">Five passionate students on a mission to the stars</p>
+                    <div
+                        class="team-grid"
+                        role="list"
+                        aria-label="Team members"
+                    >
+                        <article class="member" role="listitem">
+                            <div class="avatar" aria-hidden="true">
+                                <span>HK</span>
+                            </div>
+                            <h3>Halis Koç</h3>
+                            <p data-i18n="role.leader">Team Leader</p>
+                        </article>
+                        <article class="member" role="listitem">
+                            <div class="avatar" aria-hidden="true">
+                                <span>ME</span>
+                            </div>
+                            <h3>Muhammed Efe Kılıç</h3>
+                            <p data-i18n="role.propulsion">Propulsion Engineer</p>
+                        </article>
+                        <article class="member" role="listitem">
+                            <div class="avatar" aria-hidden="true">
+                                <span>ET</span>
+                            </div>
+                            <h3>Eymen Türkyılmaz</h3>
+                            <p data-i18n="role.aero">Aerodynamics Specialist</p>
+                        </article>
+                        <article class="member" role="listitem">
+                            <div class="avatar" aria-hidden="true">
+                                <span>AB</span>
+                            </div>
+                            <h3>Alp Boran Aktaş</h3>
+                            <p data-i18n="role.structural">Structural Engineer</p>
+                        </article>
+                        <article class="member" role="listitem">
+                            <div class="avatar" aria-hidden="true">
+                                <span>MM</span>
+                            </div>
+                            <h3>Musap Miraç Türkay</h3>
+                            <p data-i18n="role.electronics">Electronics Engineer</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Teknofest Competition -->
+            <section
+                id="competition"
+                class="section alt reveal"
+                aria-labelledby="competition-title"
+            >
+                <div class="container">
+                    <h2 id="competition-title" data-i18n="competition.title">Teknofest Model Rocket Competition</h2>
+                    <p data-i18n="competition.p1">
+                        Teknofest is Turkey's premier aerospace and technology festival, bringing together the brightest young minds to compete in various categories including model rocketry. Our team is proud to participate in this prestigious competition, where we test our engineering skills against the best teams from across Turkey and beyond.
+                    </p>
+
+                    <div class="stats" role="list" aria-label="Team statistics">
+                        <div class="stat" role="listitem">
+                            <div class="number">5</div>
+                            <div class="label" data-i18n="stats.members">Team Members</div>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <div class="number">1000m+</div>
+                            <div class="label" data-i18n="stats.altitude">Target Altitude</div>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <div class="number">1</div>
+                            <div class="label" data-i18n="stats.mission">Mission</div>
+                        </div>
+                    </div>
+
+                    <div class="center">
+                        <a class="btn primary" href="missions.html" data-i18n="btn.explore">Explore Our Missions</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ready to Launch -->
+            <section
+                id="launch"
+                class="section reveal"
+                aria-labelledby="launch-title"
+            >
+                <div class="container">
+                    <h2 id="launch-title" data-i18n="cta.title">Ready to Launch</h2>
+                    <p data-i18n="cta.text">Follow our journey as we reach for the stars</p>
+                    <div class="center" style="margin-top: 0.6rem">
+                        <a class="btn primary" href="mailto:contact@cosotech.team" aria-label="Send us an email" data-i18n="cta.btn">Get In Touch</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
